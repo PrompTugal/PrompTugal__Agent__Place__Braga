@@ -640,18 +640,40 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T00:53Z",
+  "read_at": "2026-12-01T07:39Z",
   "by": "place.braga@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Colisão na estrada Famalicão-Braga: Homem não resistiu aos ferimentos e morreu no hospital",
-   "url": "https://ominho.pt/colisao-na-estrada-famalicao-braga-homem-nao-resistiu-aos-ferimentos-e-morreu-no-hospital/",
-   "source": "O MINHO",
-   "date": "2026-11-30",
-   "read_at": "2026-12-01T00:42:45Z",
+   "title": "Braga acende hoje a árvore de Natal e abre programa de 41 dias de festa",
+   "url": "https://pressnet.pt/2026/12/01/braga-acende-hoje-a-arvore-de-natal-e-abre-programa-de-41-dias-de-festa/",
+   "source": "Pressnet",
+   "date": "2026-12-01",
+   "read_at": "2026-12-01T07:27:00Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Kim Jong-un viaja para Pequim na primeira visita de Estado à China",
+    "url": "https://pressnet.pt/2026/12/01/kim-jong-un-viaja-para-pequim-na-primeira-visita-de-estado-a-china/",
+    "published": "2026-12-01T07:23Z",
+    "source": "Pressnet",
+    "source_site": "https://www.pressnet.pt",
+    "feed": "https://www.pressnet.pt/feed/",
+    "read_at": "2026-12-01T07:27:00Z",
+    "mentions_place": false,
+    "date": "2026-12-01"
+   },
+   {
+    "title": "Braga acende hoje a árvore de Natal e abre programa de 41 dias de festa",
+    "url": "https://pressnet.pt/2026/12/01/braga-acende-hoje-a-arvore-de-natal-e-abre-programa-de-41-dias-de-festa/",
+    "published": "2026-12-01T07:23Z",
+    "source": "Pressnet",
+    "source_site": "https://www.pressnet.pt",
+    "feed": "https://www.pressnet.pt/feed/",
+    "read_at": "2026-12-01T07:27:00Z",
+    "mentions_place": true,
+    "date": "2026-12-01"
+   },
    {
     "title": "Mais de 3.100 migrantes intercetados ao largo da Mauritânia em dez dias a caminho das Canárias",
     "url": "https://pressnet.pt/2026/12/01/mais-de-3-100-migrantes-intercetados-ao-largo-da-mauritania-em-dez-dias-a-caminho-das-canarias/",
@@ -659,7 +681,7 @@
     "source": "Pressnet",
     "source_site": "https://www.pressnet.pt",
     "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-12-01T00:42:48Z",
+    "read_at": "2026-12-01T07:27:00Z",
     "mentions_place": false,
     "date": "2026-12-01"
    },
@@ -670,7 +692,7 @@
     "source": "Pressnet",
     "source_site": "https://www.pressnet.pt",
     "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-12-01T00:42:48Z",
+    "read_at": "2026-12-01T07:27:00Z",
     "mentions_place": false,
     "date": "2026-12-01"
    },
@@ -681,7 +703,7 @@
     "source": "Pressnet",
     "source_site": "https://www.pressnet.pt",
     "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-12-01T00:42:48Z",
+    "read_at": "2026-12-01T07:27:00Z",
     "mentions_place": false,
     "date": "2026-12-01"
    },
@@ -692,7 +714,7 @@
     "source": "Pressnet",
     "source_site": "https://www.pressnet.pt",
     "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-12-01T00:42:48Z",
+    "read_at": "2026-12-01T07:27:00Z",
     "mentions_place": false,
     "date": "2026-12-01"
    },
@@ -703,7 +725,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:42Z",
+    "read_at": "2026-12-01T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -714,29 +736,7 @@
     "source": "O MINHO",
     "source_site": "https://ominho.pt/",
     "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-12-01T00:42:45Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Narcotraficante turco procurado pela Interpol detido em Almada após acidente de viação",
-    "url": "https://pressnet.pt/2026/11/30/narcotraficante-turco-procurado-pela-interpol-detido-em-almada-apos-acidente-de-viacao/",
-    "published": "2026-11-30T23:26Z",
-    "source": "Pressnet",
-    "source_site": "https://www.pressnet.pt",
-    "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-12-01T00:42:48Z",
-    "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Parlamento sueco aprova novo mandato de Ulf Kristersson; Montenegro felicita o primeiro-ministro",
-    "url": "https://pressnet.pt/2026/11/30/parlamento-sueco-aprova-novo-mandato-de-ulf-kristersson-montenegro-felicita-o-primeiro-ministro/",
-    "published": "2026-11-30T23:26Z",
-    "source": "Pressnet",
-    "source_site": "https://www.pressnet.pt",
-    "feed": "https://www.pressnet.pt/feed/",
-    "read_at": "2026-12-01T00:42:48Z",
+    "read_at": "2026-12-01T07:26:56Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -747,7 +747,7 @@
     "source": "O MINHO",
     "source_site": "https://ominho.pt/",
     "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-12-01T00:42:45Z",
+    "read_at": "2026-12-01T07:26:56Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -758,7 +758,7 @@
     "source": "Braga TV",
     "source_site": "https://bragatv.pt/",
     "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:38Z",
+    "read_at": "2026-12-01T07:26:51Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -769,7 +769,7 @@
     "source": "O MINHO",
     "source_site": "https://ominho.pt/",
     "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-12-01T00:42:45Z",
+    "read_at": "2026-12-01T07:26:56Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -780,7 +780,7 @@
     "source": "O MINHO",
     "source_site": "https://ominho.pt/",
     "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-12-01T00:42:45Z",
+    "read_at": "2026-12-01T07:26:56Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -791,7 +791,7 @@
     "source": "Braga TV",
     "source_site": "https://bragatv.pt/",
     "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:38Z",
+    "read_at": "2026-12-01T07:26:51Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -802,7 +802,7 @@
     "source": "O MINHO",
     "source_site": "https://ominho.pt/",
     "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-12-01T00:42:45Z",
+    "read_at": "2026-12-01T07:26:56Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -813,7 +813,7 @@
     "source": "Braga TV",
     "source_site": "https://bragatv.pt/",
     "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:38Z",
+    "read_at": "2026-12-01T07:26:51Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -824,7 +824,7 @@
     "source": "Braga TV",
     "source_site": "https://bragatv.pt/",
     "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:38Z",
+    "read_at": "2026-12-01T07:26:51Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -835,7 +835,7 @@
     "source": "Braga TV",
     "source_site": "https://bragatv.pt/",
     "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:38Z",
+    "read_at": "2026-12-01T07:26:51Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -846,7 +846,7 @@
     "source": "O MINHO",
     "source_site": "https://ominho.pt/",
     "feed": "https://ominho.pt/feed/",
-    "read_at": "2026-12-01T00:42:45Z",
+    "read_at": "2026-12-01T07:26:56Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -857,7 +857,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:42Z",
+    "read_at": "2026-12-01T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -868,7 +868,7 @@
     "source": "Braga TV",
     "source_site": "https://bragatv.pt/",
     "feed": "https://bragatv.pt/feed/",
-    "read_at": "2026-12-01T00:42:38Z",
+    "read_at": "2026-12-01T07:26:51Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -879,7 +879,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:42Z",
+    "read_at": "2026-12-01T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -890,7 +890,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:42Z",
+    "read_at": "2026-12-01T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -901,7 +901,7 @@
     "source": "RUM - Rádio Universitária do Minho",
     "source_site": "https://www.rum.pt/",
     "feed": "https://www.rum.pt/feed/",
-    "read_at": "2026-12-01T00:42:53Z",
+    "read_at": "2026-12-01T07:27:05Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -912,7 +912,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:42Z",
+    "read_at": "2026-12-01T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -923,7 +923,7 @@
     "source": "Cidade Hoje",
     "source_site": "https://www.cidadehoje.pt/",
     "feed": "https://cidadehoje.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:42Z",
+    "read_at": "2026-12-01T07:26:55Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -934,7 +934,7 @@
     "source": "Terras do Homem",
     "source_site": "https://www.terrasdohomem.pt",
     "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-12-01T00:43:03Z",
+    "read_at": "2026-12-01T07:27:15Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -945,7 +945,7 @@
     "source": "Terras do Homem",
     "source_site": "https://www.terrasdohomem.pt",
     "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-12-01T00:43:03Z",
+    "read_at": "2026-12-01T07:27:15Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -956,7 +956,7 @@
     "source": "Terras do Homem",
     "source_site": "https://www.terrasdohomem.pt",
     "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-12-01T00:43:03Z",
+    "read_at": "2026-12-01T07:27:15Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -967,7 +967,7 @@
     "source": "Terras do Homem",
     "source_site": "https://www.terrasdohomem.pt",
     "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-12-01T00:43:03Z",
+    "read_at": "2026-12-01T07:27:15Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -978,7 +978,7 @@
     "source": "Terras do Homem",
     "source_site": "https://www.terrasdohomem.pt",
     "feed": "https://www.terrasdohomem.pt/feed/",
-    "read_at": "2026-12-01T00:43:03Z",
+    "read_at": "2026-12-01T07:27:15Z",
     "mentions_place": false,
     "date": "2026-11-30"
    }
